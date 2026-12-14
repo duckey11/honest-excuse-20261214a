@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 import os
 
-ENTRY = "I missed it because I treated 'Deadline: Friday' as a meeting invite, made an agenda, booked Room 3, and only at 4:59 realized nobody was coming, just the consequences."
+ENTRY = "Honestly, I treated 'Deadline: Friday' as a meeting invite, made an agenda, booked Room 3, prepared everything except the work, and at 4:59 realized the only attendee was the consequence."
 
 
 def main():
