@@ -1,18 +1,14 @@
-#!/usr/bin/env python3
 import os
 
-ENTRY = "Honestly, I treated 'Deadline: Friday' as a meeting invite, made an agenda, booked Room 3, prepared everything except the work, and at 4:59 realized the only attendee was the consequence."
+ENTRY = "Ms. Hart, I finished it Wednesday, hated it, rebuilt all 12 pages Thursday, loathed that more, and at 5:52 today I emailed both versions to myself to decide, which is why you have neither."
 
 
 def main():
     os.makedirs("/output", exist_ok=True)
-    try:
-        os.chmod("/output", 0o755)
-    except OSError:
-        pass
-    with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as f:
+    path = "/output/entry.txt"
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(ENTRY + "\n")
-    os.chmod("/output/entry.txt", 0o644)
+    os.chmod(path, 0o644)
 
 
 if __name__ == "__main__":
